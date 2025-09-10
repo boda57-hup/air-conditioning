@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Air Conditioning Remote</title>
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./bootstrap.css" />
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="d-flex justify-content-center align-items-center vh-100">
+      <div class="remote d-flex flex-column align-items-center">
+        
+        <!-- شاشة عرض -->
+        <div id="display" class="screen w-100">
+            <p > المكيف : <span id="air"></span></p>
+            <p> المود : <span id="modde"></span></p>
+            <p>  السرعه : <span id="speeed"></span></p>
+            <p> الحراره°C  : <span id="tempp"></span></p>
+        </div>
+
+        <!-- الأزرار -->
+        <div class="d-flex flex-column gap-2">
+          <button onclick="onandof()" class="btn btn-info btn-remote">Start / Stop</button>
+          <button onclick="Mode()" class="btn btn-primary btn-remote">Mode</button>
+          <button onclick="fanSpeed()" class="btn btn-warning btn-remote">Fan Speed</button>
+          <button onclick="tempup()" class="btn btn-success btn-remote">Temperature +</button>
+          <button onclick="tempdown()" class="btn btn-danger btn-remote">Temperature -</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
+
